@@ -1,0 +1,1903 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>International Garden Hotel Narita｜成田國際花園酒店接駁車查詢</title>
+  <style>
+    /* =========================================================================
+     * Botanical Emerald & Warm Ivory Design System (100% Offline Self-Contained)
+     * ========================================================================= */
+    :root {
+      --emerald-900: #14532d;
+      --emerald-800: #166534;
+      --emerald-700: #15803d;
+      --emerald-100: #dcfce7;
+      --emerald-50:  #f0fdf4;
+      --ivory-bg:    #f8faf8;
+      --page-bg:     #eef2ee;
+      --surface:     #ffffff;
+      --border:      #e2e8e2;
+      --border-soft: #eef2ee;
+      --text-main:   #172b1e;
+      --text-sub:    #526659;
+      --text-muted:  #7f9185;
+      --amber-600:   #d97706;
+      --amber-700:   #b45309;
+      --amber-100:   #fef3c7;
+      --amber-50:    #fffbeb;
+      --amber-bdr:   #fde68a;
+      --sky-600:     #0284c7;
+      --sky-700:     #0369a1;
+      --sky-50:      #f0f9ff;
+      --sky-bdr:     #bae6fd;
+      --rose-600:    #e11d48;
+      --rose-50:     #fff1f2;
+      --rose-bdr:    #fecdd3;
+      --radius-xl:   16px;
+      --radius-lg:   12px;
+      --radius-md:   10px;
+      --shadow-sm:   0 1px 2px rgba(20, 83, 45, 0.05);
+      --shadow-md:   0 4px 12px rgba(20, 83, 45, 0.08);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--page-bg);
+      color: var(--text-main);
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .app-shell {
+      width: 100%;
+      max-width: 520px;
+      min-height: 100vh;
+      background-color: var(--ivory-bg);
+      box-shadow: 0 0 28px rgba(20, 83, 45, 0.1);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    /* Header */
+    .app-header {
+      background: linear-gradient(145deg, var(--emerald-900) 0%, var(--emerald-800) 100%);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      box-shadow: 0 3px 12px rgba(20, 83, 45, 0.22);
+    }
+
+    .header-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 14px 16px 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #fde68a;
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 11px;
+      color: #bbf7d0;
+      opacity: 0.92;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .clock-box {
+      background: rgba(255, 255, 255, 0.13);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 5px 10px;
+      text-align: right;
+      flex-shrink: 0;
+    }
+
+    .clock-label {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #fde68a;
+      text-transform: uppercase;
+      line-height: 1;
+    }
+
+    .clock-time {
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-top: 2px;
+    }
+
+    /* Main Tabs */
+    .main-tabs {
+      display: flex;
+      gap: 8px;
+      padding: 0 16px 12px;
+    }
+
+    .main-tab-btn {
+      flex: 1;
+      border: none;
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: all 0.18s ease;
+      font-family: inherit;
+    }
+
+    .main-tab-btn.active {
+      background: #ffffff;
+      color: var(--emerald-900);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    }
+
+    .main-tab-btn:not(.active) {
+      background: rgba(255, 255, 255, 0.12);
+      color: #e2f5e8;
+    }
+
+    .main-tab-btn:not(.active):hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* Main Content */
+    .main-content {
+      flex: 1;
+      padding: 14px 14px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-sm);
+      padding: 14px;
+    }
+
+    /* Quick Shortcut Chips */
+    .chips-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    .chips-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .chip-btn {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-main);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+
+    .chip-btn.active {
+      background: var(--emerald-800);
+      border-color: var(--emerald-800);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(22, 101, 52, 0.2);
+    }
+
+    .chip-btn:not(.active):hover {
+      background: var(--emerald-50);
+      border-color: #bbf7d0;
+    }
+
+    /* Route Selector */
+    .route-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      position: relative;
+    }
+
+    .field-label {
+      display: block;
+      font-size: 10px;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+      padding-left: 2px;
+    }
+
+    .select-wrap {
+      position: relative;
+    }
+
+    .select-input {
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+      background: var(--ivory-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 11px 36px 11px 13px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-main);
+      font-family: inherit;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .select-input:focus {
+      outline: none;
+      border-color: var(--emerald-800);
+      box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.12);
+    }
+
+    .select-chevron {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      pointer-events: none;
+      color: var(--text-muted);
+    }
+
+    .swap-row {
+      display: flex;
+      justify-content: center;
+      margin: -10px 0;
+      position: relative;
+      z-index: 2;
+    }
+
+    .swap-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid #ffffff;
+      background: var(--emerald-800);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 2px 8px rgba(20, 83, 45, 0.25);
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+
+    .swap-btn:active {
+      transform: scale(0.9);
+    }
+
+    /* Segmented Sub-controls */
+    .sub-row {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .sub-row-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: #edf2ed;
+      padding: 3px;
+      border-radius: 10px;
+      gap: 3px;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      font-family: inherit;
+    }
+
+    .seg-btn.active {
+      background: #ffffff;
+      color: var(--emerald-900);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+
+    .seg-btn.active.sky {
+      color: var(--sky-700);
+    }
+
+    /* Time Filter */
+    .time-controls-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .checkbox-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-sub);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .checkbox-label input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--emerald-800);
+      cursor: pointer;
+    }
+
+    .custom-time-panel {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .custom-time-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .time-input {
+      background: var(--ivory-bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px 10px;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--emerald-900);
+      font-family: inherit;
+    }
+
+    .time-input:focus {
+      outline: none;
+      border-color: var(--emerald-800);
+    }
+
+    .preset-times {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .qtime-btn {
+      border: 1px solid var(--border);
+      background: var(--ivory-bg);
+      color: var(--text-main);
+      border-radius: 8px;
+      padding: 5px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .qtime-btn:hover {
+      background: var(--emerald-50);
+      border-color: #bbf7d0;
+      color: var(--emerald-900);
+    }
+
+    /* Boarding Info Banner */
+    .info-banner {
+      border-radius: var(--radius-xl);
+      padding: 12px 14px;
+      font-size: 12px;
+      line-height: 1.55;
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .info-banner.emerald {
+      background: var(--emerald-50);
+      border-color: #bbf7d0;
+      color: var(--emerald-900);
+    }
+
+    .info-banner.sky {
+      background: var(--sky-50);
+      border-color: var(--sky-bdr);
+      color: #0c4a6e;
+    }
+
+    .info-banner.amber {
+      background: var(--amber-50);
+      border-color: var(--amber-bdr);
+      color: #78350f;
+    }
+
+    .info-banner.rose {
+      background: var(--rose-50);
+      border-color: var(--rose-bdr);
+      color: #881337;
+    }
+
+    .banner-title {
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .banner-action-btn {
+      align-self: flex-start;
+      margin-top: 4px;
+      border: none;
+      background: var(--emerald-800);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Results Header */
+    .results-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+
+    .results-title {
+      margin: 0;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--emerald-900);
+    }
+
+    .results-count {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-sub);
+    }
+
+    /* Trip Cards */
+    .results-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .trip-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 13px 14px;
+      box-shadow: var(--shadow-sm);
+      transition: opacity 0.15s ease;
+      animation: fadeIn 0.2s ease-out;
+    }
+
+    .trip-card.is-next {
+      border-color: var(--emerald-700);
+      box-shadow: 0 0 0 2px rgba(21, 128, 61, 0.16), var(--shadow-md);
+    }
+
+    .trip-card.is-past {
+      opacity: 0.48;
+      background: #fafcfa;
+    }
+
+    .trip-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .trip-time-group {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .trip-dep {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--emerald-900);
+      line-height: 1.1;
+    }
+
+    .trip-arr {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .badges-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 5px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .badge.next {
+      background: var(--emerald-800);
+      color: #ffffff;
+    }
+
+    .badge.countdown {
+      background: var(--emerald-100);
+      color: var(--emerald-900);
+    }
+
+    .badge.amber {
+      background: var(--amber-100);
+      color: var(--amber-700);
+      border: 1px solid var(--amber-bdr);
+    }
+
+    .badge.sky {
+      background: var(--sky-50);
+      color: var(--sky-700);
+      border: 1px solid var(--sky-bdr);
+    }
+
+    .badge.direct {
+      background: var(--emerald-50);
+      color: var(--emerald-800);
+      border: 1px solid #bbf7d0;
+    }
+
+    .badge.muted {
+      background: #f1f5f1;
+      color: var(--text-sub);
+      border: 1px solid var(--border);
+    }
+
+    .trip-meta {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      color: var(--text-sub);
+    }
+
+    .stop-pill {
+      background: var(--ivory-bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 7px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    /* Empty State */
+    .empty-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 24px 16px;
+      text-align: center;
+    }
+
+    .empty-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--emerald-900);
+      margin-bottom: 6px;
+    }
+
+    .empty-desc {
+      font-size: 12px;
+      color: var(--text-sub);
+      margin: 0 0 14px;
+      line-height: 1.5;
+    }
+
+    .btn-primary {
+      border: none;
+      background: var(--emerald-800);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 9px 16px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    /* Full Timetable Tab */
+    .sub-tabs {
+      display: flex;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 5px;
+    }
+
+    .sub-tab-btn {
+      flex: 1;
+      border: none;
+      background: transparent;
+      color: var(--text-sub);
+      border-radius: 11px;
+      padding: 9px 10px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+
+    .sub-tab-btn.active {
+      background: var(--emerald-800);
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(20, 83, 45, 0.2);
+    }
+
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .table-header-bar {
+      background: var(--emerald-50);
+      border-bottom: 1px solid #bbf7d0;
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .table-header-title {
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--emerald-900);
+    }
+
+    .table-header-sub {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--emerald-700);
+    }
+
+    .timetable {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+    }
+
+    .timetable th {
+      background: #f4f7f4;
+      color: var(--text-sub);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 9px 6px;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .timetable td {
+      padding: 8px 6px;
+      border-bottom: 1px solid var(--border-soft);
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    .timetable tr:last-child td {
+      border-bottom: none;
+    }
+
+    .timetable td.hour-cell {
+      font-weight: 800;
+      color: var(--emerald-900);
+      background: #fafcfa;
+      width: 44px;
+      border-right: 1px solid var(--border-soft);
+    }
+
+    .timetable tr.current-hour td {
+      background: #ecfdf5;
+    }
+
+    .timetable tr.current-hour td.hour-cell {
+      background: var(--emerald-800);
+      color: #ffffff;
+    }
+
+    .min-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 5px;
+    }
+
+    .min-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 26px;
+      padding: 2px 5px;
+      border-radius: 6px;
+      font-weight: 700;
+      font-size: 12.5px;
+      color: var(--text-main);
+    }
+
+    .min-chip.aeon-circle {
+      border: 1.5px solid var(--amber-600);
+      background: var(--amber-50);
+      color: var(--amber-700);
+      border-radius: 999px;
+      padding: 1px 6px;
+    }
+
+    .min-chip.t3-mark {
+      border: 1.5px solid var(--sky-600);
+      background: var(--sky-50);
+      color: var(--sky-700);
+      border-radius: 6px;
+    }
+
+    .dash {
+      color: #cbd5e1;
+      font-weight: 500;
+    }
+
+    .legend-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: 13px 14px;
+      font-size: 12px;
+      color: var(--text-sub);
+      line-height: 1.65;
+    }
+
+    .legend-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--emerald-900);
+      margin: 0 0 6px;
+    }
+
+    .legend-list {
+      margin: 0;
+      padding-left: 16px;
+    }
+
+    .legend-list li {
+      margin-bottom: 4px;
+    }
+
+    /* Footer */
+    .app-footer {
+      margin-top: auto;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 14px 16px;
+      text-align: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <path d="M9 12l2 2 4-4"></path>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <h1 class="brand-title">International Garden Hotel Narita</h1>
+            <p class="brand-sub">成田國際花園酒店・免費接駁車時刻查詢</p>
+          </div>
+        </div>
+        <div class="clock-box">
+          <div class="clock-label">JST 日本時間</div>
+          <div id="jstClock" class="clock-time tabular-nums">--:--:--</div>
+        </div>
+      </div>
+
+      <!-- Two Main Top Tabs -->
+      <nav class="main-tabs" aria-label="主分頁">
+        <button type="button" class="main-tab-btn active" data-maintab="finder">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          班次查詢
+        </button>
+        <button type="button" class="main-tab-btn" data-maintab="timetable">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+          完整時刻表
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Body -->
+    <main class="main-content">
+
+      <!-- =================================================================== -->
+      <!-- TAB 1: ROUTE & TIME FINDER (班次查詢)                                -->
+      <!-- =================================================================== -->
+      <div id="tabFinder" style="display:flex; flex-direction:column; gap:14px;">
+
+        <!-- Quick Route Shortcut Chips -->
+        <section aria-label="常用路線快捷鍵">
+          <div id="presetChips" class="chips-scroll"></div>
+        </section>
+
+        <!-- Route Selector Card -->
+        <section class="card">
+          <div class="route-stack">
+            <div>
+              <label for="originSelect" class="field-label">出發地 Origin</label>
+              <div class="select-wrap">
+                <select id="originSelect" class="select-input">
+                  <option value="hotel">成田國際花園酒店 (International Garden Hotel)</option>
+                  <option value="airport">成田機場 (Narita Airport)</option>
+                  <option value="jr">JR 成田站 (東口 4 號站牌)</option>
+                  <option value="aeon">AEON Mall 成田</option>
+                </select>
+                <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <div class="swap-row">
+              <button id="swapBtn" type="button" class="swap-btn" title="互換出發地與目的地" aria-label="互換出發地與目的地">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="17 1 21 5 17 9"></polyline>
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+                  <polyline points="7 23 3 19 7 15"></polyline>
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+                </svg>
+              </button>
+            </div>
+
+            <div>
+              <label for="destSelect" class="field-label">目的地 Destination</label>
+              <div class="select-wrap">
+                <select id="destSelect" class="select-input">
+                  <option value="hotel">成田國際花園酒店 (International Garden Hotel)</option>
+                  <option value="airport" selected>成田機場 (Narita Airport)</option>
+                  <option value="jr">JR 成田站 (東口 4 號站牌)</option>
+                  <option value="aeon">AEON Mall 成田</option>
+                </select>
+                <svg class="select-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Airport Terminal Sub-Selector -->
+          <div id="terminalRow" class="sub-row">
+            <span class="sub-row-label">選擇航廈</span>
+            <div class="segmented" role="group" aria-label="選擇機場航廈">
+              <button type="button" class="seg-btn sky" data-terminal="T1">第 1 航廈 (T1)</button>
+              <button type="button" class="seg-btn sky active" data-terminal="T2">第 2 航廈 (T2)</button>
+              <button type="button" class="seg-btn sky" data-terminal="T3">第 3 航廈 (T3)</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Time Filter Card -->
+        <section class="card">
+          <div class="time-controls-top">
+            <div class="segmented" role="group" aria-label="時間模式">
+              <button type="button" class="seg-btn active" data-timemode="now">現在起 (JST)</button>
+              <button type="button" class="seg-btn" data-timemode="custom">自訂時間</button>
+            </div>
+
+            <label class="checkbox-label">
+              <input id="showAllToggle" type="checkbox" />
+              <span>顯示今日全部班次</span>
+            </label>
+          </div>
+
+          <div id="customTimePanel" class="custom-time-panel hidden">
+            <div class="custom-time-row">
+              <span class="sub-row-label">選擇基準時間</span>
+              <input id="customTimeInput" type="time" value="10:00" class="time-input tabular-nums" />
+            </div>
+            <div class="preset-times">
+              <button type="button" class="qtime-btn tabular-nums" data-qtime="05:00">05:00</button>
+              <button type="button" class="qtime-btn tabular-nums" data-qtime="10:00">10:00</button>
+              <button type="button" class="qtime-btn tabular-nums" data-qtime="14:00">14:00</button>
+              <button type="button" class="qtime-btn tabular-nums" data-qtime="19:00">19:00</button>
+              <button type="button" class="qtime-btn tabular-nums" data-qtime="21:00">21:00</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Dynamic Boarding Info Banner -->
+        <section id="boardingBanner" aria-live="polite"></section>
+
+        <!-- Results Header -->
+        <div class="results-header">
+          <h2 id="resultsTitle" class="results-title"></h2>
+          <span id="resultsCount" class="results-count"></span>
+        </div>
+
+        <!-- Results List -->
+        <section id="resultsList" class="results-list" aria-live="polite"></section>
+      </div>
+
+      <!-- =================================================================== -->
+      <!-- TAB 2: FULL TIMETABLE (完整時刻表)                                   -->
+      <!-- =================================================================== -->
+      <div id="tabTimetable" class="hidden" style="display:flex; flex-direction:column; gap:14px;">
+        <div class="sub-tabs" role="tablist">
+          <button type="button" class="sub-tab-btn active" data-ttline="airport">機場線 (Hotel ↔ 機場)</button>
+          <button type="button" class="sub-tab-btn" data-ttline="city">市區線 (Hotel ↔ JR 成田 / AEON)</button>
+        </div>
+
+        <div id="timetableContent" style="display:flex; flex-direction:column; gap:12px;"></div>
+      </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div><strong>International Garden Hotel Narita</strong>｜成田國際花園酒店</div>
+      <div>100% 離線可用時刻資料庫・實際發車時間可能因交通狀況微調</div>
+    </footer>
+  </div>
+
+  <script>
+    /*************************************************************************
+     * 1. EXACT VERIFIED TIMETABLE DATABASE (International Garden Hotel Narita)
+     *************************************************************************/
+    const GARDEN_DB = {
+      // 1. Airport Line (Hotel <-> Narita Airport, via Hilton Tokyo Narita Airport)
+      airport: {
+        fromHotel: [
+          { time: "05:10", stopsT3: true },
+          { time: "05:40", stopsT3: true },
+          { time: "06:10", stopsT3: false },
+          { time: "06:40", stopsT3: false },
+          { time: "07:10", stopsT3: false },
+          { time: "07:40", stopsT3: false },
+          { time: "08:10", stopsT3: false },
+          { time: "08:40", stopsT3: false },
+          { time: "09:10", stopsT3: false },
+          { time: "10:10", stopsT3: false },
+          { time: "11:10", stopsT3: false },
+          { time: "12:10", stopsT3: false },
+          { time: "13:10", stopsT3: false },
+          { time: "14:10", stopsT3: false },
+          { time: "15:10", stopsT3: false },
+          { time: "16:10", stopsT3: false },
+          { time: "16:40", stopsT3: false },
+          { time: "17:10", stopsT3: false },
+          { time: "17:40", stopsT3: false },
+          { time: "18:10", stopsT3: false },
+          { time: "18:40", stopsT3: false },
+          { time: "19:10", stopsT3: false },
+          { time: "20:10", stopsT3: false },
+          { time: "21:10", stopsT3: false },
+          { time: "22:10", stopsT3: false },
+          { time: "23:10", stopsT3: false }
+        ],
+        fromT1: [
+          "06:45", "07:15", "07:45", "08:15", "08:45", "09:15", "09:45",
+          "10:45", "11:45", "12:45", "13:45", "14:45", "15:45", "16:45",
+          "17:15", "17:45", "18:15", "18:45", "19:15", "19:45",
+          "20:45", "21:45", "22:45", "23:45"
+        ],
+        fromT2: [
+          "06:55", "07:25", "07:55", "08:25", "08:55", "09:25", "09:55",
+          "10:55", "11:55", "12:55", "13:55", "14:55", "15:55", "16:55",
+          "17:25", "17:55", "18:25", "18:55", "19:25", "19:55",
+          "20:55", "21:55", "22:55", "23:55"
+        ]
+      },
+
+      // 2. JR Narita Station & AEON Mall Line (21 linked trips)
+      city: [
+        { hotel: "06:20", jr: "06:35", aeon: null },
+        { hotel: "07:20", jr: "07:35", aeon: null },
+        { hotel: "08:20", jr: "08:35", aeon: null },
+        { hotel: "09:20", jr: "09:35", aeon: null },
+        { hotel: "10:20", jr: "10:35", aeon: "10:55" },
+        { hotel: "10:40", jr: "10:55", aeon: "11:15" },
+        { hotel: "11:40", jr: "11:55", aeon: null },
+        { hotel: "12:10", jr: "12:25", aeon: "12:45" },
+        { hotel: "13:10", jr: "13:25", aeon: null },
+        { hotel: "13:40", jr: "13:55", aeon: null },
+        { hotel: "14:10", jr: "14:25", aeon: "14:45" },
+        { hotel: "15:10", jr: "15:25", aeon: null },
+        { hotel: "16:10", jr: "16:25", aeon: null },
+        { hotel: "17:20", jr: "17:35", aeon: "17:55" },
+        { hotel: "18:25", jr: "18:40", aeon: null },
+        { hotel: "19:10", jr: "19:25", aeon: "19:45" },
+        { hotel: "20:25", jr: "20:40", aeon: "21:00" },
+        { hotel: "21:10", jr: "21:25", aeon: "21:45" },
+        { hotel: "21:40", jr: "21:55", aeon: "22:15" },
+        { hotel: "22:30", jr: "22:45", aeon: null },
+        { hotel: "23:05", jr: "23:25", aeon: null }
+      ]
+    };
+
+    /*************************************************************************
+     * 2. STATE & SHORTCUT PRESETS
+     *************************************************************************/
+    const state = {
+      mainTab: "finder",      // 'finder' | 'timetable'
+      origin: "hotel",
+      dest: "airport",
+      terminal: "T2",         // 'T1' | 'T2' | 'T3'
+      timeMode: "now",        // 'now' | 'custom'
+      customTime: "10:00",
+      showAll: false,
+      ttLine: "airport"       // 'airport' | 'city'
+    };
+
+    const PRESETS = [
+      { label: "飯店 → 機場", origin: "hotel", dest: "airport", terminal: "T2" },
+      { label: "機場 T2 → 飯店", origin: "airport", dest: "hotel", terminal: "T2" },
+      { label: "機場 T1 → 飯店", origin: "airport", dest: "hotel", terminal: "T1" },
+      { label: "飯店 → JR 成田站", origin: "hotel", dest: "jr" },
+      { label: "JR 成田站 → 飯店", origin: "jr", dest: "hotel" },
+      { label: "飯店 → AEON", origin: "hotel", dest: "aeon" },
+      { label: "AEON → 飯店", origin: "aeon", dest: "hotel" }
+    ];
+
+    const LOC_LABELS = {
+      hotel: "成田國際花園酒店",
+      airport: "成田機場",
+      jr: "JR 成田站",
+      aeon: "AEON Mall 成田"
+    };
+
+    /*************************************************************************
+     * 3. TIME UTILITIES (JST / UTC+9)
+     *************************************************************************/
+    function getJSTNow() {
+      const now = new Date();
+      const utcMs = now.getTime() + now.getTimezoneOffset() * 60000;
+      return new Date(utcMs + 9 * 3600000);
+    }
+
+    function toMinutes(hhmm) {
+      const [h, m] = hhmm.split(":").map(Number);
+      return h * 60 + m;
+    }
+
+    function addMinutes(hhmm, mins) {
+      const total = (toMinutes(hhmm) + mins) % 1440;
+      const h = String(Math.floor(total / 60)).padStart(2, "0");
+      const m = String(total % 60).padStart(2, "0");
+      return `${h}:${m}`;
+    }
+
+    function getRefMinutes() {
+      if (state.timeMode === "custom") {
+        return toMinutes(state.customTime || "00:00");
+      }
+      const jst = getJSTNow();
+      return jst.getHours() * 60 + jst.getMinutes();
+    }
+
+    function formatCountdown(diffMins) {
+      if (diffMins <= 0) return "即將發車";
+      if (diffMins < 60) return `${diffMins} 分後`;
+      const h = Math.floor(diffMins / 60);
+      const m = diffMins % 60;
+      return m === 0 ? `${h} 小時後` : `${h}時${m}分後`;
+    }
+
+    /*************************************************************************
+     * 4. ROUTE QUERY ENGINE & DYNAMIC BOARDING BANNERS
+     *************************************************************************/
+    function getRouteData() {
+      const { origin, dest, terminal } = state;
+
+      // Same origin & destination
+      if (origin === dest) {
+        return {
+          banner: {
+            tone: "amber",
+            title: "出發地與目的地相同",
+            body: "請選擇不同的出發地與目的地，或直接點擊上方常用路線快捷鍵。"
+          },
+          trips: [],
+          isBlocked: true
+        };
+      }
+
+      // Airport <-> JR / AEON (Two separate lines)
+      if ((origin === "airport" && (dest === "jr" || dest === "aeon")) ||
+          ((origin === "jr" || origin === "aeon") && dest === "airport")) {
+        return {
+          banner: {
+            tone: "amber",
+            title: "機場線與市區線為兩條獨立路線，無法一車直達",
+            body: "飯店的「機場線」與「JR 成田站 / AEON 線」皆以成田國際花園酒店為起迄端點。建議您先搭車返回飯店轉乘，或直接於成田機場搭乘 JR 總武線／京成本線前往成田站（約 10 分鐘）。"
+          },
+          trips: [],
+          isBlocked: true
+        };
+      }
+
+      // AEON -> JR Narita (One-way loop notice)
+      if (origin === "aeon" && dest === "jr") {
+        return {
+          banner: {
+            tone: "amber",
+            title: "單向循環路線：AEON 發車後直接返回飯店",
+            body: "市區線採單向循環（飯店 → JR 成田站 → AEON Mall → 返回飯店），從 AEON Mall 發車後不會再繞回 JR 成田站。若需前往 JR 成田站，建議搭乘一般路線公車，或先搭回飯店再轉乘。"
+          },
+          trips: [],
+          isBlocked: true
+        };
+      }
+
+      // Airport T3 -> Hotel (No return shuttle)
+      if (origin === "airport" && terminal === "T3" && dest === "hotel") {
+        return {
+          banner: {
+            tone: "rose",
+            title: "第 3 航廈 (T3) 無返程接駁車",
+            body: "僅清晨 5 點檔（05:10、05:40）停靠 T3 送機。返程請步行或搭乘機場免費航廈接駁巴士，前往「第 2 航廈 (T2) 1 樓 26 號站牌」搭乘。",
+            actionLabel: "一鍵切換至：機場 T2 → 飯店",
+            actionType: "switchT2"
+          },
+          trips: [],
+          isBlocked: true
+        };
+      }
+
+      // 1. Hotel -> Airport
+      if (origin === "hotel" && dest === "airport") {
+        if (terminal === "T3") {
+          const trips = GARDEN_DB.airport.fromHotel
+            .filter(item => item.stopsT3)
+            .map(item => ({
+              dep: item.time,
+              stop: "飯店大廳前發車",
+              badges: [
+                { text: "停靠 T3", tone: "amber" },
+                { text: "經由希爾頓", tone: "sky" }
+              ],
+              note: "清晨 5 點檔專屬停靠第 3 航廈（經由成田機場希爾頓酒店）"
+            }));
+          return {
+            banner: {
+              tone: "amber",
+              title: "前往第 3 航廈 (T3) 注意事項",
+              body: "全線皆經由「成田機場希爾頓酒店」前往機場。僅 05:10、05:40 兩班停靠第 3 航廈 (T3)；其餘時段僅停靠 T2 / T1，建議搭至 T2 後步行或轉航廈接駁車前往 T3。"
+            },
+            trips,
+            isBlocked: false
+          };
+        }
+
+        const trips = GARDEN_DB.airport.fromHotel.map(item => ({
+          dep: item.time,
+          stop: "飯店大廳前發車",
+          badges: [
+            ...(item.stopsT3 ? [{ text: "停靠 T3", tone: "amber" }] : []),
+            { text: "經由希爾頓", tone: "sky" }
+          ],
+          note: item.stopsT3
+            ? "經由希爾頓酒店 → 停靠 T3 / T2 / T1"
+            : "經由希爾頓酒店 → 停靠 T2 / T1（不停 T3）"
+        }));
+        return {
+          banner: {
+            tone: "sky",
+            title: `飯店大廳前發車 → 成田機場 ${terminal}`,
+            body: "全線皆經由「成田機場希爾頓酒店」前往機場；僅 05:10、05:40 兩班停靠第 3 航廈 (T3)。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 2. Airport T1 -> Hotel
+      if (origin === "airport" && terminal === "T1" && dest === "hotel") {
+        const trips = GARDEN_DB.airport.fromT1.map(t => ({
+          dep: t,
+          stop: "T1 1 樓 16 號站牌",
+          badges: [
+            { text: `經 T2 (${addMinutes(t, 10)})`, tone: "sky" },
+            { text: "經由希爾頓", tone: "muted" }
+          ],
+          note: "發車後約 10 分鐘停靠第 2 航廈，再經由希爾頓返回成田國際花園酒店"
+        }));
+        return {
+          banner: {
+            tone: "sky",
+            title: "乘車處：第一航廈 (T1) 1 樓 16 號站牌",
+            body: "每班車發車後 10 分鐘停靠第 2 航廈 (T2)，再經由「成田機場希爾頓酒店」返回飯店。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 3. Airport T2 -> Hotel
+      if (origin === "airport" && terminal === "T2" && dest === "hotel") {
+        const trips = GARDEN_DB.airport.fromT2.map(t => ({
+          dep: t,
+          stop: "T2 1 樓 26 號站牌",
+          badges: [
+            { text: "經由希爾頓返回", tone: "sky" }
+          ],
+          note: "自第 2 航廈 1 樓 26 號站牌發車，經由希爾頓返回成田國際花園酒店"
+        }));
+        return {
+          banner: {
+            tone: "sky",
+            title: "乘車處：第二航廈 (T2) 1 樓 26 號站牌",
+            body: "於第 2 航廈 1 樓 26 號巴士站牌搭乘，經由「成田機場希爾頓酒店」返回飯店。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 4. Hotel -> JR Narita
+      if (origin === "hotel" && dest === "jr") {
+        const trips = GARDEN_DB.city.map(row => ({
+          dep: row.hotel,
+          arr: `約 ${row.jr} 到`,
+          stop: "飯店大廳前發車",
+          badges: row.aeon
+            ? [{ text: `○ 續行 AEON (${row.aeon})`, tone: "amber" }]
+            : [{ text: "直達 JR 成田站", tone: "direct" }],
+          note: "車程約 15 分鐘直達 JR 成田站東口 4 號站牌"
+        }));
+        return {
+          banner: {
+            tone: "emerald",
+            title: "飯店大廳前發車 → JR 成田站東口 4 號站牌",
+            body: "車程約 15 分鐘直達 JR 成田站東口 4 號站牌（標記 ○ 之班次停靠 JR 站後將續行 AEON Mall）。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 5. Hotel -> AEON
+      if (origin === "hotel" && dest === "aeon") {
+        const trips = GARDEN_DB.city
+          .filter(row => row.aeon)
+          .map(row => ({
+            dep: row.hotel,
+            arr: `約 ${row.aeon} 到`,
+            stop: "飯店大廳前發車",
+            badges: [
+              { text: "○ 前往 AEON Mall", tone: "amber" },
+              { text: `經 JR 成田 (${row.jr})`, tone: "muted" }
+            ],
+            note: `經由 JR 成田站東口 (${row.jr}) 前往 AEON Mall 成田`
+          }));
+        return {
+          banner: {
+            tone: "amber",
+            title: "飯店大廳前發車 → AEON Mall 成田",
+            body: "經由 JR 成田站東口前往 AEON Mall 成田（僅標記 ○ 之班次前往 AEON，共 9 班）。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 6. JR Narita -> Hotel
+      if (origin === "jr" && dest === "hotel") {
+        const trips = GARDEN_DB.city.map(row => ({
+          dep: row.jr,
+          stop: "JR 成田站東口 4 號站牌",
+          badges: row.aeon
+            ? [{ text: `○ 經由 AEON Mall (${row.aeon}發)`, tone: "amber" }]
+            : [{ text: "直達飯店", tone: "direct" }],
+          note: row.aeon
+            ? `先繞經 AEON Mall 成田（${row.aeon} 發車）再返回飯店`
+            : "不繞經 AEON Mall，直接返回成田國際花園酒店"
+        }));
+        return {
+          banner: {
+            tone: "emerald",
+            title: "乘車處：JR 成田站東口 4 號站牌",
+            body: "部分班次（標記 ○）會先繞經 AEON Mall 成田再回飯店，請留意下方卡面「直達飯店」與「經由 AEON Mall」徽章。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 7. JR Narita -> AEON
+      if (origin === "jr" && dest === "aeon") {
+        const trips = GARDEN_DB.city
+          .filter(row => row.aeon)
+          .map(row => ({
+            dep: row.jr,
+            arr: `約 ${row.aeon} 到`,
+            stop: "JR 成田站東口 4 號站牌",
+            badges: [{ text: "○ 前往 AEON Mall", tone: "amber" }],
+            note: `由 JR 成田站東口 4 號站牌出發，約 ${row.aeon} 抵達 AEON Mall`
+          }));
+        return {
+          banner: {
+            tone: "amber",
+            title: "乘車處：JR 成田站東口 4 號站牌 → AEON Mall",
+            body: "顯示所有自 JR 成田站東口 4 號站牌前往 AEON Mall 成田的班次（標記 ○）。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      // 8. AEON -> Hotel
+      if (origin === "aeon" && dest === "hotel") {
+        const trips = GARDEN_DB.city
+          .filter(row => row.aeon)
+          .map(row => ({
+            dep: row.aeon,
+            stop: "AEON Mall 成田站牌",
+            badges: [{ text: "直接返回飯店", tone: "direct" }],
+            note: "由 AEON Mall 成田站牌發車，直接返回成田國際花園酒店"
+          }));
+        return {
+          banner: {
+            tone: "emerald",
+            title: "乘車處：AEON Mall 成田站牌 → 飯店",
+            body: "於 AEON Mall 成田站牌發車，直接返回成田國際花園酒店（不繞回 JR 成田站）。"
+          },
+          trips,
+          isBlocked: false
+        };
+      }
+
+      return { banner: null, trips: [], isBlocked: false };
+    }
+
+    /*************************************************************************
+     * 5. DOM REFERENCES & RENDER FUNCTIONS
+     *************************************************************************/
+    const els = {
+      jstClock: document.getElementById("jstClock"),
+      tabFinder: document.getElementById("tabFinder"),
+      tabTimetable: document.getElementById("tabTimetable"),
+      presetChips: document.getElementById("presetChips"),
+      originSelect: document.getElementById("originSelect"),
+      destSelect: document.getElementById("destSelect"),
+      swapBtn: document.getElementById("swapBtn"),
+      terminalRow: document.getElementById("terminalRow"),
+      showAllToggle: document.getElementById("showAllToggle"),
+      customTimePanel: document.getElementById("customTimePanel"),
+      customTimeInput: document.getElementById("customTimeInput"),
+      boardingBanner: document.getElementById("boardingBanner"),
+      resultsTitle: document.getElementById("resultsTitle"),
+      resultsCount: document.getElementById("resultsCount"),
+      resultsList: document.getElementById("resultsList"),
+      timetableContent: document.getElementById("timetableContent")
+    };
+
+    function renderFinder() {
+      // Preset Chips
+      els.presetChips.innerHTML = PRESETS.map((p, idx) => {
+        const isActive =
+          state.origin === p.origin &&
+          state.dest === p.dest &&
+          (!p.terminal || state.terminal === p.terminal);
+        return `
+          <button type="button" class="chip-btn ${isActive ? "active" : ""}" data-preset="${idx}">
+            ${p.label}
+          </button>
+        `;
+      }).join("");
+
+      // Selects
+      els.originSelect.value = state.origin;
+      els.destSelect.value = state.dest;
+
+      // Terminal Selector visibility
+      const hasAirport = state.origin === "airport" || state.dest === "airport";
+      els.terminalRow.classList.toggle("hidden", !hasAirport);
+      document.querySelectorAll("[data-terminal]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.terminal === state.terminal);
+      });
+
+      // Time Controls
+      document.querySelectorAll("[data-timemode]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.timemode === state.timeMode);
+      });
+      els.customTimePanel.classList.toggle("hidden", state.timeMode !== "custom");
+      els.showAllToggle.checked = state.showAll;
+
+      // Route Data
+      const { banner, trips, isBlocked } = getRouteData();
+
+      // Dynamic Boarding Banner
+      if (banner) {
+        els.boardingBanner.innerHTML = `
+          <div class="info-banner ${banner.tone}">
+            <div class="banner-title">${banner.title}</div>
+            <div>${banner.body}</div>
+            ${banner.actionLabel ? `
+              <button type="button" class="banner-action-btn" data-banner-action="${banner.actionType}">
+                ${banner.actionLabel}
+              </button>
+            ` : ""}
+          </div>
+        `;
+      } else {
+        els.boardingBanner.innerHTML = "";
+      }
+
+      // Title
+      const oText = state.origin === "airport" ? `成田機場 ${state.terminal}` : LOC_LABELS[state.origin];
+      const dText = state.dest === "airport" ? `成田機場 ${state.terminal}` : LOC_LABELS[state.dest];
+      els.resultsTitle.textContent = `${oText} → ${dText}`;
+
+      if (isBlocked) {
+        els.resultsCount.textContent = "";
+        els.resultsList.innerHTML = "";
+        return;
+      }
+
+      const refMins = getRefMinutes();
+      const jstNow = getJSTNow();
+      const nowMins = jstNow.getHours() * 60 + jstNow.getMinutes();
+
+      // Identify the next upcoming trip index in the full list
+      const nextUpcomingIdx = trips.findIndex(t => toMinutes(t.dep) >= refMins);
+      const displayTrips = state.showAll
+        ? trips
+        : trips.filter(t => toMinutes(t.dep) >= refMins);
+
+      els.resultsCount.textContent = state.showAll
+        ? `今日共 ${trips.length} 班`
+        : `尚餘 ${displayTrips.length} 班`;
+
+      if (displayTrips.length === 0) {
+        els.resultsList.innerHTML = `
+          <div class="empty-card">
+            <div class="empty-title">此時段已無接駁車班次</div>
+            <p class="empty-desc">基準時間之後今日已無發車班次，您可以開啟「顯示今日全部班次」查看完整班表。</p>
+            <button type="button" id="showAllFallbackBtn" class="btn-primary">
+              顯示今日全部班次（共 ${trips.length} 班）
+            </button>
+          </div>
+        `;
+        const fallbackBtn = document.getElementById("showAllFallbackBtn");
+        if (fallbackBtn) {
+          fallbackBtn.addEventListener("click", () => {
+            state.showAll = true;
+            renderFinder();
+          });
+        }
+        return;
+      }
+
+      els.resultsList.innerHTML = displayTrips.map(trip => {
+        const depMins = toMinutes(trip.dep);
+        const isPast = state.showAll && depMins < refMins;
+        const isNext = nextUpcomingIdx !== -1 && trip.dep === trips[nextUpcomingIdx].dep;
+        const countdownDiff = state.timeMode === "now" ? (depMins - nowMins) : (depMins - refMins);
+
+        const badgesHTML = [
+          isNext ? `<span class="badge next">下一班</span>` : "",
+          isNext ? `<span class="badge countdown tabular-nums">${formatCountdown(countdownDiff)}</span>` : "",
+          ...trip.badges.map(b => `<span class="badge ${b.tone}">${b.text}</span>`)
+        ].join("");
+
+        return `
+          <article class="trip-card ${isNext ? "is-next" : ""} ${isPast ? "is-past" : ""}">
+            <div class="trip-top">
+              <div class="trip-time-group">
+                <span class="trip-dep tabular-nums">${trip.dep}</span>
+                ${trip.arr ? `<span class="trip-arr tabular-nums">→ ${trip.arr}</span>` : ""}
+              </div>
+              <div class="badges-wrap">${badgesHTML}</div>
+            </div>
+            <div class="trip-meta">
+              <span class="stop-pill">${trip.stop}</span>
+              <span>${trip.note}</span>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderTimetable() {
+      document.querySelectorAll("[data-ttline]").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.ttline === state.ttLine);
+      });
+
+      const currentJSTHour = getJSTNow().getHours();
+
+      if (state.ttLine === "airport") {
+        // Group Airport Line by hour (5..23)
+        const rows = [];
+        for (let h = 5; h <= 23; h++) {
+          const hh = String(h).padStart(2, "0");
+          const fromHotel = GARDEN_DB.airport.fromHotel.filter(x => x.time.startsWith(hh + ":"));
+          const fromT1 = GARDEN_DB.airport.fromT1.filter(t => t.startsWith(hh + ":"));
+          const fromT2 = GARDEN_DB.airport.fromT2.filter(t => t.startsWith(hh + ":"));
+
+          const renderHotelMins = fromHotel.length
+            ? `<div class="min-chips">${fromHotel.map(x => {
+                const mm = x.time.split(":")[1];
+                return `<span class="min-chip tabular-nums ${x.stopsT3 ? "t3-mark" : ""}" title="${x.stopsT3 ? "停靠第 3 航廈 (T3)" : ""}">${mm}${x.stopsT3 ? "*" : ""}</span>`;
+              }).join("")}</div>`
+            : `<span class="dash">—</span>`;
+
+          const renderPlainMins = arr => arr.length
+            ? `<div class="min-chips">${arr.map(t => `<span class="min-chip tabular-nums">${t.split(":")[1]}</span>`).join("")}</div>`
+            : `<span class="dash">—</span>`;
+
+          rows.push(`
+            <tr class="${h === currentJSTHour ? "current-hour" : ""}">
+              <td class="hour-cell tabular-nums">${h}</td>
+              <td>${renderHotelMins}</td>
+              <td>${renderPlainMins(fromT1)}</td>
+              <td>${renderPlainMins(fromT2)}</td>
+            </tr>
+          `);
+        }
+
+        els.timetableContent.innerHTML = `
+          <div class="table-card">
+            <div class="table-header-bar">
+              <span class="table-header-title">機場線完整時刻表</span>
+              <span class="table-header-sub">Hotel ↔ 成田機場 (T1 / T2)</span>
+            </div>
+            <table class="timetable">
+              <thead>
+                <tr>
+                  <th>時</th>
+                  <th>飯店發<br>From Hotel</th>
+                  <th>T1 發<br>1F 16號</th>
+                  <th>T2 發<br>1F 26號</th>
+                </tr>
+              </thead>
+              <tbody>${rows.join("")}</tbody>
+            </table>
+          </div>
+
+          <div class="legend-card">
+            <h3 class="legend-title">官方時刻表備註說明</h3>
+            <ul class="legend-list">
+              <li><strong>全線經由希爾頓：</strong>往返成田機場之接駁車皆經由「成田機場希爾頓酒店 (Hilton Tokyo Narita Airport)」。</li>
+              <li><strong>清晨 5 點檔停靠 T3（標示 *）：</strong>僅 05:10、05:40 兩班停靠第 3 航廈 (T3)；第 3 航廈無返程接駁車，請至第 2 航廈 1 樓 26 號站牌搭乘。</li>
+              <li><strong>綠色底色列：</strong>代表目前日本時間 (JST) 所在小時。</li>
+            </ul>
+          </div>
+        `;
+      } else {
+        // Group City Line by hour (6..23)
+        const rows = [];
+        for (let h = 6; h <= 23; h++) {
+          const hh = String(h).padStart(2, "0");
+          const hotelTrips = GARDEN_DB.city.filter(r => r.hotel.startsWith(hh + ":"));
+          const jrTrips = GARDEN_DB.city.filter(r => r.jr.startsWith(hh + ":"));
+          const aeonTrips = GARDEN_DB.city.filter(r => r.aeon && r.aeon.startsWith(hh + ":"));
+
+          const renderHotel = hotelTrips.length
+            ? `<div class="min-chips">${hotelTrips.map(r => {
+                const mm = r.hotel.split(":")[1];
+                return `<span class="min-chip tabular-nums ${r.aeon ? "aeon-circle" : ""}">${mm}</span>`;
+              }).join("")}</div>`
+            : `<span class="dash">—</span>`;
+
+          const renderJR = jrTrips.length
+            ? `<div class="min-chips">${jrTrips.map(r => {
+                const mm = r.jr.split(":")[1];
+                return `<span class="min-chip tabular-nums ${r.aeon ? "aeon-circle" : ""}">${mm}</span>`;
+              }).join("")}</div>`
+            : `<span class="dash">—</span>`;
+
+          const renderAeon = aeonTrips.length
+            ? `<div class="min-chips">${aeonTrips.map(r => {
+                const mm = r.aeon.split(":")[1];
+                return `<span class="min-chip tabular-nums">${mm}</span>`;
+              }).join("")}</div>`
+            : `<span class="dash">—</span>`;
+
+          rows.push(`
+            <tr class="${h === currentJSTHour ? "current-hour" : ""}">
+              <td class="hour-cell tabular-nums">${h}</td>
+              <td>${renderHotel}</td>
+              <td>${renderJR}</td>
+              <td>${renderAeon}</td>
+            </tr>
+          `);
+        }
+
+        els.timetableContent.innerHTML = `
+          <div class="table-card">
+            <div class="table-header-bar">
+              <span class="table-header-title">市區線完整時刻表</span>
+              <span class="table-header-sub">Hotel ↔ JR 成田站 / AEON Mall</span>
+            </div>
+            <table class="timetable">
+              <thead>
+                <tr>
+                  <th>時</th>
+                  <th>飯店發<br>From Hotel</th>
+                  <th>JR 成田東口發<br>4 號站牌</th>
+                  <th>AEON Mall 發<br>返飯店</th>
+                </tr>
+              </thead>
+              <tbody>${rows.join("")}</tbody>
+            </table>
+          </div>
+
+          <div class="legend-card">
+            <h3 class="legend-title">官方時刻表備註說明</h3>
+            <ul class="legend-list">
+              <li><strong>○ 琥珀圓框標記：</strong>自飯店發車時代表「經由 JR 成田站前往 AEON Mall 成田」；自 JR 成田站發車時代表「經由 AEON Mall 成田再返回飯店」。</li>
+              <li><strong>單向循環提醒：</strong>由 AEON Mall 成田發車後直接返回飯店，不會再繞回 JR 成田站。</li>
+              <li><strong>綠色底色列：</strong>代表目前日本時間 (JST) 所在小時。</li>
+            </ul>
+          </div>
+        `;
+      }
+    }
+
+    function renderAll() {
+      document.querySelectorAll(".main-tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.maintab === state.mainTab);
+      });
+      els.tabFinder.classList.toggle("hidden", state.mainTab !== "finder");
+      els.tabTimetable.classList.toggle("hidden", state.mainTab !== "timetable");
+
+      if (state.mainTab === "finder") {
+        renderFinder();
+      } else {
+        renderTimetable();
+      }
+    }
+
+    /*************************************************************************
+     * 6. EVENT LISTENERS & LIVE JST CLOCK
+     *************************************************************************/
+    document.querySelectorAll(".main-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.mainTab = btn.dataset.maintab;
+        renderAll();
+      });
+    });
+
+    els.presetChips.addEventListener("click", e => {
+      const btn = e.target.closest("button[data-preset]");
+      if (!btn) return;
+      const p = PRESETS[Number(btn.dataset.preset)];
+      state.origin = p.origin;
+      state.dest = p.dest;
+      if (p.terminal) state.terminal = p.terminal;
+      renderFinder();
+    });
+
+    els.originSelect.addEventListener("change", e => {
+      state.origin = e.target.value;
+      renderFinder();
+    });
+
+    els.destSelect.addEventListener("change", e => {
+      state.dest = e.target.value;
+      renderFinder();
+    });
+
+    els.swapBtn.addEventListener("click", () => {
+      const tmp = state.origin;
+      state.origin = state.dest;
+      state.dest = tmp;
+      renderFinder();
+    });
+
+    document.querySelectorAll("[data-terminal]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.terminal = btn.dataset.terminal;
+        renderFinder();
+      });
+    });
+
+    document.querySelectorAll("[data-timemode]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.timeMode = btn.dataset.timemode;
+        state.showAll = false;
+        renderFinder();
+      });
+    });
+
+    els.showAllToggle.addEventListener("change", e => {
+      state.showAll = e.target.checked;
+      renderFinder();
+    });
+
+    els.customTimeInput.addEventListener("input", e => {
+      state.customTime = e.target.value;
+      state.showAll = false;
+      renderFinder();
+    });
+
+    document.querySelectorAll("[data-qtime]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.timeMode = "custom";
+        state.customTime = btn.dataset.qtime;
+        state.showAll = false;
+        els.customTimeInput.value = state.customTime;
+        renderFinder();
+      });
+    });
+
+    els.boardingBanner.addEventListener("click", e => {
+      const btn = e.target.closest("button[data-banner-action]");
+      if (!btn) return;
+      if (btn.dataset.bannerAction === "switchT2") {
+        state.origin = "airport";
+        state.dest = "hotel";
+        state.terminal = "T2";
+        renderFinder();
+      }
+    });
+
+    document.querySelectorAll("[data-ttline]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        state.ttLine = btn.dataset.ttline;
+        renderTimetable();
+      });
+    });
+
+    // Live JST Clock (updates every 1s; auto-refreshes countdowns every 30s)
+    function updateClock() {
+      const jst = getJSTNow();
+      const h = String(jst.getHours()).padStart(2, "0");
+      const m = String(jst.getMinutes()).padStart(2, "0");
+      const s = String(jst.getSeconds()).padStart(2, "0");
+      els.jstClock.textContent = `${h}:${m}:${s}`;
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+    setInterval(() => {
+      if (state.mainTab === "finder" && state.timeMode === "now") {
+        renderFinder();
+      } else if (state.mainTab === "timetable") {
+        renderTimetable();
+      }
+    }, 30000);
+
+    // Initial Render
+    renderAll();
+  </script>
+</body>
+</html>
